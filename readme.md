@@ -31,7 +31,7 @@ O sistema permite cadastrar alunos e listar alunos armazenando em um banco de da
 
   Chamar DAO para salvar e listar alunos
 
-  Não contém SQL, apenas regrar de fluxo de aplicação
+  Não contém SQL, apenas regras de fluxo de aplicação
 
 # - Aluno (model)
 
