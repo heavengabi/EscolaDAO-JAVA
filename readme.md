@@ -6,14 +6,14 @@ O sistema permite cadastrar alunos e listar alunos armazenando em um banco de da
 --- 
 
 ## Objetivos do Projeto 
-- Separar responsabilidades no cõdigo
-- Demnonstrar a comunicação entre Java e Banco de Dados
+- Separar responsabilidades no código
+- Demonstrar a comunicação entre Java e Banco de Dados
 - Aplicar boas práticas como:
 - DAO
-- MODEL
+- Model
 - Factory de Conexão
 - Evitar SQL Injection
-- Facilitar a manutenção e evolução do Sistema
+- Facilitar a manutenção e Evolução do Sistema
 ---
 # Estrutura do Projeto
 
@@ -44,25 +44,26 @@ O sistema permite cadastrar alunos e listar alunos armazenando em um banco de da
   Construtores
 
   Getters e Setters
- # - AlunoDAO (dao)
 
-Responsável por:
+# - AlunoDAO (dao)
 
-Executar comandos SQL
+  Responsável por:
 
-Fazer operações CRUD
+  Executar comandos SQL
 
-Converter dados do banco em objetos Java
+  Fazer operações CRUD
 
-Métodos:
+  Converter dados do banco em objetos Java
 
-cadastrar(Aluno aluno)
+  Métodos:
 
-listar()
+  cadastrar(Aluno aluno)
+
+  listar()
 
 - Centraliza toda a lógica de acesso ao banco.
 
-- ConnectionFactory (config)
+# - ConnectionFactory (config)
 
 Responsável por:
 
